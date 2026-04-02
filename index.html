@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in to your Microsoft account</title>
+    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+
+        <!-- Microsoft Logo -->
+        <div class="ms-logo">
+            <svg width="21" height="21" viewBox="0 0 21 21" xmlns="http://www.w3.org/2000/svg">
+                <rect x="0" y="0" width="10" height="10" fill="#f25022"/>
+                <rect x="11" y="0" width="10" height="10" fill="#7fba00"/>
+                <rect x="0" y="11" width="10" height="10" fill="#00a4ef"/>
+                <rect x="11" y="11" width="10" height="10" fill="#ffb900"/>
+            </svg>
+            <span class="ms-logo-text">Microsoft</span>
+        </div>
+
+        <!-- Title -->
+        <h1 class="title">Sign in</h1>
+
+        <!-- Form -->
+        <form id="loginForm" class="login-form">
+
+            <!-- Email -->
+            <div class="input-group">
+                <label for="email" class="input-label">Email address, user id</label>
+                <input
+                    type="text"
+                    id="email"
+                    name="email"
+                    class="form-input"
+                    autocomplete="username"
+                    required
+                >
+            </div>
+
+            <!-- Password -->
+            <div class="input-group">
+                <label for="password" class="input-label">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    class="form-input"
+                    autocomplete="current-password"
+                    required
+                >
+            </div>
+
+            <!-- Country / state -->
+            <div class="input-group">
+                <label for="country" class="input-label">Country / state</label>
+                <input
+                    type="text"
+                    id="country"
+                    name="country"
+                    class="form-input"
+                >
+            </div>
+
+            <!-- Button Row -->
+            <div class="button-row">
+                <button type="submit" class="submit-button">
+                    <span class="button-text">Next</span>
+                </button>
+                <a href="#" class="signin-options-link">
+                    <svg class="key-icon" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9.5 0a6.5 6.5 0 0 1 1.386 12.853l-.2.044L13 15.207l-.146.147-.854-.854-.5.5-.5-.5-.5.5-.5-.5-.5.5L8.5 14l1.207-1.207A6.5 6.5 0 0 1 9.5 0zm0 1a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11zm0 2a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7zm0 1a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z"/>
+                    </svg>
+                    Sign-in options
+                </a>
+            </div>
+
+        </form>
+    </div>
+
+    <!-- Notification -->
+    <div class="notification" id="notification">
+        <span id="notificationText"></span>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

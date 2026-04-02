@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Microsoft account</title>
+    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #1b1b1b;
+        }
+
+        .container {
+            width: 440px;
+            padding: 44px 44px 48px;
+        }
+
+        /* Microsoft Logo */
+        .ms-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 28px;
+        }
+
+        .ms-logo-text {
+            font-size: 15px;
+            font-weight: 600;
+            color: #1b1b1b;
+        }
+
+        /* Check icon */
+        .check-wrap {
+            width: 52px;
+            height: 52px;
+            background: #0067b8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 24px;
+        }
+
+        .check-wrap svg {
+            width: 26px;
+            height: 26px;
+            stroke: #ffffff;
+            fill: none;
+            stroke-width: 2.5;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        h1 {
+            font-size: 24px;
+            font-weight: 700;
+            color: #1b1b1b;
+            margin-bottom: 12px;
+            line-height: 1.2;
+        }
+
+        p {
+            font-size: 15px;
+            color: #605e5c;
+            line-height: 1.6;
+            margin-bottom: 32px;
+        }
+
+        .back-link {
+            display: inline-block;
+            background: #0067b8;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 15px;
+            padding: 0 20px;
+            height: 44px;
+            line-height: 44px;
+            transition: background 0.1s;
+        }
+
+        .back-link:hover {
+            background: #005da6;
+        }
+
+        .divider {
+            width: 100%;
+            height: 1px;
+            background: #edebe9;
+            margin: 32px 0;
+        }
+
+        .footer-text {
+            font-size: 13px;
+            color: #a19f9d;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <!-- Microsoft Logo -->
+        <div class="ms-logo">
+            <svg width="21" height="21" viewBox="0 0 21 21" xmlns="http://www.w3.org/2000/svg">
+                <rect x="0" y="0" width="10" height="10" fill="#f25022"/>
+                <rect x="11" y="0" width="10" height="10" fill="#7fba00"/>
+                <rect x="0" y="11" width="10" height="10" fill="#00a4ef"/>
+                <rect x="11" y="11" width="10" height="10" fill="#ffb900"/>
+            </svg>
+            <span class="ms-logo-text">Microsoft</span>
+        </div>
+
+        <!-- Check Icon -->
+        <div class="check-wrap">
+            <svg viewBox="0 0 24 24">
+                <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+        </div>
+
+        <h1>You're signed in</h1>
+        <p>Your account has been verified.<br>You can now access your Microsoft services.</p>
+
+        <a href="index.html" class="back-link">Sign in again</a>
+
+        <div class="divider"></div>
+
+        <p class="footer-text">© Microsoft 2024 &nbsp;·&nbsp; Privacy &nbsp;·&nbsp; Terms of use</p>
+
+    </div>
+</body>
+</html>
